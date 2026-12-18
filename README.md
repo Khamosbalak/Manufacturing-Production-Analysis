@@ -1,7 +1,7 @@
-# Manufac# Soumyajit Maity
+# Manufacturing-Production-Analysis
 
 ## About Me
-I am a first-year **BBA (General)** student at **Bhawanipur Global Campus** with an academic foundation in **Pure Science** from **Mugberia Gangadhar High School (H.S.)**. Combining analytical thinking from my science background with core business and management principles, I am focused on understanding how operational efficiency drives organizational growth. I am currently building my practical knowledge through applied projects, including a study on **Manufacturing Production Analysis**.
+I am Soumyajit Maity first-year **BBA (General)** student at **Bhawanipur Global Campus** with an academic foundation in **Pure Science** from **Mugberia Gangadhar High School (H.S.)**. Combining analytical thinking from my science background with core business and management principles, I am focused on understanding how operational efficiency drives organizational growth. I am currently building my practical knowledge through applied projects, including a study on **Manufacturing Production Analysis**.
 
 ---
 
