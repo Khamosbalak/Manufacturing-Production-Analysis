@@ -9,5 +9,3 @@ An analytical study focused on examining production workflows, operational effic
 
 ---
 
-## Contact
-* **Email:** [maityrony43@gmail.com](mailto:maityrony43@gmail.com)turing-Production-Analysis
